@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#33483f">
+  <meta name="description" content="Una escritura para tu corazón - Barrio Cristo Rey. Encuentra un mensaje espiritual para cada emoción.">
+  <title>Una escritura para tu corazón | Barrio Cristo Rey</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div class="ornament" aria-hidden="true">✦</div>
+      <p class="eyebrow">UN MENSAJE PARA CADA MOMENTO</p>
+      <h1>Una escritura<br><em>para tu corazón</em></h1>
+      <p class="ward">Barrio Cristo Rey</p>
+      <div class="rule"><span>✧</span></div>
+      <p class="intro">¿Cómo te sientes hoy? Elige una emoción y encuentra un mensaje que pueda acompañarte.</p>
+    </header>
+
+    <section class="emotion-section" aria-labelledby="emotion-title">
+      <h2 id="emotion-title">Hoy me siento...</h2>
+      <div class="emotions">
+        <button class="emotion happy" data-emotion="feliz"><span>☀</span>Feliz</button>
+        <button class="emotion sad" data-emotion="triste"><span>♡</span>Triste</button>
+        <button class="emotion confused" data-emotion="confundido"><span>✧</span>Confundido</button>
+        <button class="emotion angry" data-emotion="enojado"><span>☁</span>Enojado</button>
+        <button class="emotion grateful" data-emotion="agradecido"><span>❀</span>Agradecido</button>
+        <button class="emotion excited" data-emotion="emocionado"><span>✦</span>Emocionado</button>
+      </div>
+    </section>
+
+    <section id="result" class="result hidden" aria-live="polite">
+      <div class="result-top"><span class="result-label">UN MENSAJE PARA TI</span><span class="sparkle">✦</span></div>
+      <p id="result-emotion" class="result-emotion"></p>
+      <p id="reflection" class="reflection"></p>
+      <div class="scripture-line"></div>
+      <p id="reference" class="reference"></p>
+      <p class="source-note">Busca el pasaje en tus Escrituras y dedica unos minutos a meditar en él.</p>
+      <button id="another" class="another">Dame otro mensaje <span>↗</span></button>
+    </section>
+
+    <footer>
+      <p>«Acércate a Cristo, y Él te dará luz»</p>
+      <span>BARRIO CRISTO REY</span>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
